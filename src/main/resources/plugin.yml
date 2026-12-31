@@ -1,0 +1,10 @@
+name: StarkIndustrial
+version: 1.0.0
+main: ru.starkindustrial.StarkIndustrialPlugin
+author: StarkIndustrial
+description: Плагин брони и технологий Старка для Spigot 1.12.2
+
+commands:
+  stark:
+    description: Команды Stark Industrial
+    usage: /stark
